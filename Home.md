@@ -26,7 +26,7 @@ El repositorio reúne varias aplicaciones y componentes relacionados con el trat
 - [[Aplicación JavaFX]]
 - [[Aplicación Android]]
 - [[Minijuego Unity]]
-- [[Integración continua y calidad]]
+- [[Decisiones técnicas y arquitectura]]
 - [[Instalación y ejecución]]
 - [[Manual de usuario]]
 - [[Pruebas y estado conocido]]
