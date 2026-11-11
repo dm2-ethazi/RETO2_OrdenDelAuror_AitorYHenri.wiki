@@ -32,7 +32,3 @@ El repositorio reúne varias aplicaciones y componentes relacionados con el trat
 - [[Pruebas y estado conocido]]
 - [[Seguridad y formatos criptográficos]]
 - [[Solución de problemas]]
-
-## Estado y alcance de esta documentación
-
-La Wiki describe lo que se ha podido verificar en los archivos fuente de las ramas exportadas. No se han ejecutado todas las aplicaciones ni se han validado todos los flujos en dispositivos reales. Las cuestiones pendientes o no verificables se indican expresamente.
