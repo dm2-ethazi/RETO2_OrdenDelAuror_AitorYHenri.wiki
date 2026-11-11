@@ -125,26 +125,3 @@ Para demostrar cobertura:
 3. Guardar el porcentaje, el comando utilizado y el informe.
 4. Configurar el pipeline para publicar/validar la cobertura.
 5. No declarar cumplido el 80 % hasta disponer de un resultado verificable y explicar qué código queda excluido, si existe alguna exclusión.
-
-## 6. Evidencias que conviene adjuntar
-
-| ID | Evidencia |
-|---|---|
-| EV-01 | Ejecución correcta de las pruebas Python |
-| EV-02 | Ejecución de pruebas Android |
-| EV-03 | Compilación correcta de JavaFX |
-| EV-04 | Ejecución del minijuego Unity |
-| EV-05 | Cifrado y descifrado de un archivo pequeño |
-| EV-06 | Cifrado y descifrado de un archivo de 1 MiB |
-| EV-07 | Cifrado y descifrado de un archivo de al menos 20 MiB |
-| EV-08 | Comparación SHA-256 del original y el recuperado |
-| EV-09 | Contraseña incorrecta o archivo corrupto gestionado correctamente |
-| EV-10 | Ejecución del workflow en GitHub Actions |
-| EV-11 | Informe de cobertura que acredite el mínimo exigido |
-| EV-12 | Pull Request integrada con revisión de otro integrante |
-
-Las capturas deben mostrar el contexto suficiente: comando o pantalla, resultado y, cuando proceda, nombre/tamaño del archivo probado. No incluir contraseñas reales, claves ni datos sensibles.
-
-## 7. Estado de la evidencia en esta Wiki
-
-Esta página es un plan de validación y una lista de evidencias pendientes de recopilar. No contiene resultados de ejecución ni porcentajes de cobertura inventados. Actualizar las tablas cuando se hayan ejecutado las pruebas y sustituir los estados pendientes por resultados comprobables.
