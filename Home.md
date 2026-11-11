@@ -32,3 +32,5 @@ El repositorio reúne varias aplicaciones y componentes relacionados con el trat
 - [[Pruebas y estado conocido]]
 - [[Seguridad y formatos criptográficos]]
 - [[Solución de problemas]]
+- [[Solución de problemas]]
+
