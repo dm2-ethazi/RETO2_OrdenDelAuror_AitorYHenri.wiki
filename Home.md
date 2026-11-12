@@ -4,8 +4,7 @@ Bienvenido a la documentación técnica y funcional de **Orden del Auror**, proy
 
 ## Objetivo
 
-El repositorio reúne varias aplicaciones y componentes relacionados con el tratamiento de archivos y el descifrado de información mediante distintos algoritmos. La documentación de esta Wiki se ha elaborado a partir del código incluido en las ramas exportadas del repositorio.
-
+El repositorio reúne varias aplicaciones y componentes relacionados con el tratamiento de archivos y el descifrado de información mediante distintos algoritmos.
 ## Módulos identificados
 
 | Módulo | Tecnología | Rama de referencia | Responsabilidad observada |
