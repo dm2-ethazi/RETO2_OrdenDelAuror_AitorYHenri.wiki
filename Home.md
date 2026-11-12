@@ -16,8 +16,6 @@ El repositorio reúne varias aplicaciones y componentes relacionados con el trat
 | Minijuego | Unity / C# | `feature/unity` | Menús, acertijos, movimiento, vida y localización |
 | Calidad e integración | GitHub Actions | `feature/ci-cd` | Workflow, hooks y documentación de Git |
 
-> **Nota sobre las ramas:** `main` y `develop` del ZIP exportado contienen únicamente archivos mínimos de estructura (`.gitkeep`) y configuración/documentación de Git. El código de los módulos aparece en las ramas `feature/*`. Por ello, esta Wiki documenta las ramas de funcionalidad y no presupone que todo esté integrado en `main`.
-
 ## Navegación
 
 - [[Visión general y arquitectura]]
