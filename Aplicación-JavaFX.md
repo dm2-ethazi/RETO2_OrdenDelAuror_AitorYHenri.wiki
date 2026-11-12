@@ -54,4 +54,4 @@ Compilación:
 
 - Revisar `pom.xml` para las versiones exactas de Java, JavaFX y bibliotecas.
 - No almacenar contraseñas reales ni secretos en el repositorio.
-- La compatibilidad del formato AES con Android debe comprobarse con archivos de prueba comunes: las dos implementaciones observadas no utilizan el mismo formato de cabecera ni la misma derivación de clave.
+- La compatibilidad del formato AES con Android debe comprobarse con archivos de prueba comunes.
