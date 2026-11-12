@@ -30,7 +30,7 @@ El servicio recibe un `ProgressCallback` para comunicar bytes procesados y tama�
 
 ## Internacionalización
 
-`LanguageManager` carga recursos con la base `lang.messages` y permite cambiar el idioma mediante un código de idioma. Los ficheros disponibles en la rama son español (`es`), inglés (`en`) y euskera (`eus`). En el código revisado el idioma inicial se establece explícitamente a español; no se debe asumir detección automática del idioma del sistema.
+`LanguageManager` carga recursos con la base `lang.messages` y permite cambiar el idioma mediante un código de idioma. Los ficheros disponibles en la rama son español (`es`), inglés (`en`) y euskera (`eus`). No se debe asumir detección automática del idioma del sistema.
 
 ## Instalación y ejecución
 
