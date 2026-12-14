@@ -59,4 +59,4 @@ Compilación:
 ## Diagrama de Casos de Uso
 
 Se adjunta el diagrama de Casos de Uso del proyecto.
-![alt](url)
+![alt](images/casos_uso.png)
