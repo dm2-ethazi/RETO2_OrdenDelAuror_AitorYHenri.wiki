@@ -113,3 +113,8 @@ La separación por módulos facilita que cada parte tenga sus propias dependenci
 - Pruebas que verifican su comportamiento.
 
 La integración entre módulos debe quedar demostrada mediante un flujo real y pruebas de interoperabilidad; la mera existencia de ramas separadas no demuestra esa integración.
+
+## 9. Diagrama de Casos de Uso
+
+Se adjunta el diagrama de Casos de Uso del proyecto.
+![alt](images/casos_uso.png)
