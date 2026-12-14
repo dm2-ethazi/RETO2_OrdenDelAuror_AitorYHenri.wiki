@@ -55,3 +55,8 @@ Compilación:
 - Revisar `pom.xml` para las versiones exactas de Java, JavaFX y bibliotecas.
 - No almacenar contraseñas reales ni secretos en el repositorio.
 - La compatibilidad del formato AES con Android debe comprobarse con archivos de prueba comunes.
+
+## Diagrama de Casos de Uso
+
+Se adjunta el diagrama de Casos de Uso del proyecto.
+![alt](url)
